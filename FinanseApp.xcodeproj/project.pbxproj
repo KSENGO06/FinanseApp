@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		D79761222FAD025700481769 /* FitnesApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnesApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D79761222FAD025700481769 /* FinanseApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FinanseApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D79761242FAD025700481769 /* FitnesApp */ = {
+		D79761242FAD025700481769 /* FinanseApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitnesApp;
+			path = FinanseApp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		D79761192FAD025700481769 = {
 			isa = PBXGroup;
 			children = (
-				D79761242FAD025700481769 /* FitnesApp */,
+				D79761242FAD025700481769 /* FinanseApp */,
 				D79761232FAD025700481769 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		D79761232FAD025700481769 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D79761222FAD025700481769 /* FitnesApp.app */,
+				D79761222FAD025700481769 /* FinanseApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D79761212FAD025700481769 /* FitnesApp */ = {
+		D79761212FAD025700481769 /* FinanseApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D797612D2FAD025800481769 /* Build configuration list for PBXNativeTarget "FitnesApp" */;
+			buildConfigurationList = D797612D2FAD025800481769 /* Build configuration list for PBXNativeTarget "FinanseApp" */;
 			buildPhases = (
 				D797611E2FAD025700481769 /* Sources */,
 				D797611F2FAD025700481769 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				D79761242FAD025700481769 /* FitnesApp */,
+				D79761242FAD025700481769 /* FinanseApp */,
 			);
-			name = FitnesApp;
+			name = FinanseApp;
 			packageProductDependencies = (
 			);
 			productName = FitnesApp;
-			productReference = D79761222FAD025700481769 /* FitnesApp.app */;
+			productReference = D79761222FAD025700481769 /* FinanseApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = D797611D2FAD025700481769 /* Build configuration list for PBXProject "FitnesApp" */;
+			buildConfigurationList = D797611D2FAD025700481769 /* Build configuration list for PBXProject "FinanseApp" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D79761212FAD025700481769 /* FitnesApp */,
+				D79761212FAD025700481769 /* FinanseApp */,
 			);
 		};
 /* End PBXProject section */
@@ -266,12 +266,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ksengo.FitnesApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -297,19 +301,23 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ksengo.FitnesApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D797611D2FAD025700481769 /* Build configuration list for PBXProject "FitnesApp" */ = {
+		D797611D2FAD025700481769 /* Build configuration list for PBXProject "FinanseApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D797612B2FAD025800481769 /* Debug */,
@@ -318,7 +326,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D797612D2FAD025800481769 /* Build configuration list for PBXNativeTarget "FitnesApp" */ = {
+		D797612D2FAD025800481769 /* Build configuration list for PBXNativeTarget "FinanseApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D797612E2FAD025800481769 /* Debug */,
